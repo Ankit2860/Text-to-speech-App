@@ -17,3 +17,5 @@ or frameworks required.
 🙌 Acknowledgements
 MDN Web Docs - Web Speech API
 
+ Deployment
+ https://ankit2860.github.io/Text-to-speech-App/
